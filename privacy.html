@@ -24,7 +24,7 @@
   </header>
 
   <h1>Privacy Policy</h1>
-  <div class="updated">Last updated: August 2026</div>
+  <div class="updated">Last updated: December 2026</div>
 
   <p>This Privacy Policy explains how FitTier ("we," "us," "our," "FitTier") collects, uses, and protects your information when you use the FitTier mobile application (the "App").</p>
 
@@ -33,10 +33,15 @@
 
   <h2>2. Information We Collect</h2>
   <p><strong>Account information:</strong> When you create an account, we collect your email address and a securely hashed password (via our authentication provider, Supabase).</p>
-  <p><strong>Profile information:</strong> Display name, age, sex, height, current weight, goal weight, activity level, fitness goals, dietary preferences, and motivation notes you choose to provide during onboarding or in your profile.</p>
+  <p><strong>Profile information:</strong> Display name, age, sex, height, current weight, goal weight, activity level, fitness goals, and the answers you choose to give during onboarding or in your profile. These can include dietary preferences (for example vegetarian, keto, halal or kosher), foods you avoid, how often you cook, usual meal and sleep times, how often and where you work out, past attempts and obstacles, coach tone and motivation notes.</p>
+  <p>Some dietary choices, such as halal or kosher, may suggest religious beliefs. Answering is optional. We use these answers only to personalize your plan and food suggestions.</p>
   <p><strong>Health and fitness data you log:</strong> Food entries (including AI-estimated calories and macronutrients), workout entries (type, duration, calories burned), sleep duration and quality, mood and energy levels, and body weight over time. This is considered health-related data.</p>
+  <p><strong>Meal photos:</strong> If you photograph a meal or choose a photo, we send it to our AI provider to estimate the food, calories and macronutrients. Photos you save with a meal are kept in private storage linked to your account. The App removes location metadata before a photo is stored.</p>
+  <p><strong>Voice input:</strong> If you dictate instead of typing, your device's speech recognition turns your voice into text. Depending on your device and settings, Apple may process the audio. We receive the text, not the audio recording.</p>
+  <p><strong>Coach messages:</strong> The messages you send to the Coach, and its replies.</p>
+  <p><strong>Your chest:</strong> The promise you write to yourself, why it matters to you, your goal, obstacles, first name and related dates. This is stored with your account so you can read it again. It is not sent to our AI provider.</p>
   <p><strong>AI-generated content:</strong> Daily tier scores, letter grades, and personalized written feedback generated based on the data above.</p>
-  <p><strong>Usage and device information:</strong> App version, device type, operating system, crash logs, and general usage patterns, collected to maintain and improve the App.</p>
+  <p><strong>Usage and device information:</strong> App version, device type, operating system, a device identifier, language and region settings, crash logs, and how you use the App (for example which onboarding steps you complete). We use this to maintain and improve the App and to prevent misuse.</p>
   <p><strong>Subscription information:</strong> If you purchase a subscription, payment is processed by Apple (App Store) or Google (Play Store) and, where applicable, RevenueCat, our subscription management provider. We do not directly collect or store your payment card details.</p>
 
   <h2>3. How We Use Your Information</h2>
@@ -56,14 +61,16 @@
   <p>To operate FitTier, certain data is shared with the following service providers, each acting under their own privacy and security practices:</p>
   <ul>
     <li><strong>Supabase</strong> (database, authentication, and backend hosting)</li>
-    <li><strong>Anthropic</strong> (Claude API — processes your logged daily data to generate your tier score explanation and coaching feedback; Anthropic does not use this data to train its models under standard API terms)</li>
+    <li><strong>Anthropic</strong> (Claude API) processes the data needed for the AI features you use: meal photos and descriptions, supplements, workouts, sleep, mood, energy, stress, body data, age, sex, goals, diet preferences, motivation, past obstacles, tier results and Coach messages. It returns food and workout estimates, plan texts, tier explanations and Coach replies. Starting with version 1.0.8, the App asks for your permission before it sends this data, and you can turn it off anytime in Profile, under "AI data sharing". Anthropic does not use this data to train its models under standard API terms.</li>
     <li><strong>Resend</strong> (transactional email delivery, e.g., confirmation codes)</li>
     <li><strong>RevenueCat</strong> (subscription and entitlement management)</li>
     <li><strong>Apple App Store / Google Play Store</strong> (app distribution and payment processing)</li>
   </ul>
+  <p>We share personal data only with providers that are required to protect it to the same or an equal standard as this policy.</p>
 
   <h2>5. Data Retention</h2>
   <p>We retain your data for as long as your account is active. If you delete your account through the Profile screen, your personal data and logged entries are permanently deleted from our systems within a reasonable timeframe, except where retention is required by law (e.g., financial records related to subscriptions).</p>
+  <p>Saved meal photos are kept until you delete the meal or your account.</p>
 
   <h2>6. Your Rights</h2>
   <p>If you are located in the European Economic Area (EEA) or United Kingdom, you have rights under the General Data Protection Regulation (GDPR), including the right to:</p>
